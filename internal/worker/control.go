@@ -31,7 +31,7 @@ import (
 	"sync"
 	"time"
 
-	"dashu-harness-worker/internal/platform/specconst"
+	"github.com/dashu-ai-lab/dashu-harness-worker/internal/platform/specconst"
 )
 
 // 三态决定与后端枚举取自评审稿 Control；许可首版 revision 固定为 1。

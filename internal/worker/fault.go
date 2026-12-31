@@ -7,7 +7,7 @@ package worker
 import (
 	"errors"
 
-	"dashu-harness-worker/internal/platform/specconst"
+	"github.com/dashu-ai-lab/dashu-harness-worker/internal/platform/specconst"
 )
 
 // 已登记码别名：同步错误满足 floor(code/1000) 等于实际 HTTP 状态。

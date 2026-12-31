@@ -14,7 +14,7 @@ import (
 	"strings"
 	"testing"
 
-	"dashu-harness-worker/internal/platform/specconst"
+	"github.com/dashu-ai-lab/dashu-harness-worker/internal/platform/specconst"
 )
 
 // proxyListenerFunc 让独立监听在测试中只返回宿主侧登记事实，不打开套接字。

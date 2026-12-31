@@ -26,7 +26,7 @@ import (
 	"slices"
 	"time"
 
-	"dashu-harness-worker/internal/platform/specconst"
+	"github.com/dashu-ai-lab/dashu-harness-worker/internal/platform/specconst"
 )
 
 // 两组枚举逐字取自评审稿，停止证明与容量证明是彼此独立的事实。

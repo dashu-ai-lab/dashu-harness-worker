@@ -16,7 +16,7 @@ import (
 	"testing"
 	"time"
 
-	"dashu-harness-worker/internal/worker"
+	"github.com/dashu-ai-lab/dashu-harness-worker/internal/worker"
 )
 
 type fixtureIssuer struct{}

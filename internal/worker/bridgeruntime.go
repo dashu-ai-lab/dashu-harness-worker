@@ -16,7 +16,7 @@ import (
 	"time"
 	"unicode/utf8"
 
-	"dashu-harness-worker/internal/platform/specconst"
+	"github.com/dashu-ai-lab/dashu-harness-worker/internal/platform/specconst"
 )
 
 var bridgeKeyPattern = regexp.MustCompile(`^[A-Za-z0-9_.:-]{1,128}$`)

@@ -10,7 +10,7 @@ import (
 	"errors"
 	"testing"
 
-	"dashu-harness-worker/internal/platform/specconst"
+	"github.com/dashu-ai-lab/dashu-harness-worker/internal/platform/specconst"
 )
 
 // hwrcScope 与 hwrcKey 对应评审稿回显的原作用域及原 run_key 四元组。

@@ -8,8 +8,8 @@ package main
 import (
 	"context"
 
-	"dashu-harness-worker/internal/platform/specconst"
-	"dashu-harness-worker/internal/worker"
+	"github.com/dashu-ai-lab/dashu-harness-worker/internal/platform/specconst"
+	"github.com/dashu-ai-lab/dashu-harness-worker/internal/worker"
 )
 
 // rootConfig 是组合根加载后的配置快照，不含令牌明文与远端响应。

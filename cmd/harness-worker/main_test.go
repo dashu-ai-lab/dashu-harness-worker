@@ -20,8 +20,8 @@ import (
 	"testing"
 	"time"
 
-	"dashu-harness-worker/internal/platform/specconst"
-	"dashu-harness-worker/internal/worker"
+	"github.com/dashu-ai-lab/dashu-harness-worker/internal/platform/specconst"
+	"github.com/dashu-ai-lab/dashu-harness-worker/internal/worker"
 )
 
 type preflightRuntime struct{ calls int }

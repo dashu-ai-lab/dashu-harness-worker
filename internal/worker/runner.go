@@ -7,7 +7,7 @@ import (
 	"sync"
 	"time"
 
-	"dashu-harness-worker/internal/platform/specconst"
+	"github.com/dashu-ai-lab/dashu-harness-worker/internal/platform/specconst"
 )
 
 // 运行时是部署时配置的可信适配器，不是由提示词选择的可执行程序。

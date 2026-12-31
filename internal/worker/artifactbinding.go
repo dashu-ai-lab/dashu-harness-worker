@@ -69,7 +69,7 @@ import (
 	"strconv"
 	"time"
 
-	"dashu-harness-worker/internal/platform/specconst"
+	"github.com/dashu-ai-lab/dashu-harness-worker/internal/platform/specconst"
 )
 
 // 常量只登记评审稿已有的枚举值与固定字段值，不新增编号或阶段。

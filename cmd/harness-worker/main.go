@@ -16,8 +16,8 @@ import (
 	"syscall"
 	"time"
 
-	"dashu-harness-worker/internal/platform/specconst"
-	"dashu-harness-worker/internal/worker"
+	"github.com/dashu-ai-lab/dashu-harness-worker/internal/platform/specconst"
+	"github.com/dashu-ai-lab/dashu-harness-worker/internal/worker"
 )
 
 // 组合根默认注入仓内受管窄端口实现；缺配置时拒绝启动而不回落演示模式。

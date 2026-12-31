@@ -20,7 +20,7 @@ import (
 	"regexp"
 	"strings"
 
-	"dashu-harness-worker/internal/platform/specconst"
+	"github.com/dashu-ai-lab/dashu-harness-worker/internal/platform/specconst"
 )
 
 // 访问密钥固定 32 字节，由 crypto/rand 生成，不来自配置、任务数据或厂商密钥。

@@ -11,7 +11,7 @@ import (
 	"errors"
 	"net/http"
 
-	"dashu-harness-worker/internal/platform/specconst"
+	"github.com/dashu-ai-lab/dashu-harness-worker/internal/platform/specconst"
 )
 
 // InvocationIDHeader 是可信网关成功模型响应头，SSE 情形只在响应头而非每帧出现。

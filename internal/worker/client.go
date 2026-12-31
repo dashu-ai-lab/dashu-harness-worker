@@ -18,7 +18,7 @@ import (
 	"strings"
 	"syscall"
 
-	"dashu-harness-worker/internal/platform/specconst"
+	"github.com/dashu-ai-lab/dashu-harness-worker/internal/platform/specconst"
 )
 
 // 协调接口只接受现有的私有 Worker 受众值。每次请求单独读取令牌，

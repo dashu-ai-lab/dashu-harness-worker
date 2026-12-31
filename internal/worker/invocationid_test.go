@@ -12,7 +12,7 @@ import (
 	"strings"
 	"testing"
 
-	"dashu-harness-worker/internal/platform/specconst"
+	"github.com/dashu-ai-lab/dashu-harness-worker/internal/platform/specconst"
 )
 
 func invocationTestHeader(values ...string) http.Header {

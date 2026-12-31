@@ -12,7 +12,7 @@ import (
 	"time"
 	"unicode/utf8"
 
-	"dashu-harness-worker/internal/platform/specconst"
+	"github.com/dashu-ai-lab/dashu-harness-worker/internal/platform/specconst"
 )
 
 // event.summary 按 UTF-8 字符数取 1–4096；不按字节截断降级。

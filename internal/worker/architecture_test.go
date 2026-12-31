@@ -14,7 +14,7 @@ import (
 	"strings"
 	"testing"
 
-	"dashu-harness-worker/internal/platform/specconst"
+	"github.com/dashu-ai-lab/dashu-harness-worker/internal/platform/specconst"
 )
 
 // 分层分组按 04 §2「或等价结构」以文件职责登记，见 docs/layering.md。
@@ -26,7 +26,7 @@ var domainFiles = map[string]bool{
 // 禁用依赖用于识别数据库驱动、上层包与演示适配器。
 var bannedImports = []string{
 	"database/sql", "github.com/lib/pq", "github.com/go-sql-driver/mysql",
-	"dashu-harness-worker/cmd", "gomonkey",
+	"github.com/dashu-ai-lab/dashu-harness-worker/cmd", "gomonkey",
 }
 
 // 演示适配器标识只允许出现在 _test.go，生产装配不得引用。
@@ -50,7 +50,8 @@ func scanSource(name, src string) ([]string, error) {
 		}
 		// 静态登记码包属于平台常量层，领域可引用；运行循环、适配层与组合根不可反向依赖。
 		if domainFiles[filepath.Base(name)] && (strings.HasPrefix(path, "net/http") ||
-			strings.HasPrefix(path, "os/exec") || strings.HasPrefix(path, "dashu-harness-worker/cmd")) {
+			strings.HasPrefix(path, "os/exec") ||
+			strings.HasPrefix(path, "github.com/dashu-ai-lab/dashu-harness-worker/cmd")) {
 			problems = append(problems, name+": reverse dependency "+path)
 		}
 	}
@@ -282,10 +283,13 @@ func TestArchitectureRedLineCounterexamples(t *testing.T) {
 	}{
 		{"DB 驱动", "model.go", "package worker\nimport \"database/sql\"\n", 1, 0},
 		{"领域反向依赖", "model.go", "package worker\nimport \"net/http\"\n", 1, 0},
-		{"组合根反向依赖", "gates.go", "package worker\nimport \"dashu-harness-worker/cmd/harness-worker\"\n", 2, 0},
+		{"组合根反向依赖", "gates.go",
+			"package worker\nimport " +
+				"\"github.com/dashu-ai-lab/dashu-harness-worker/cmd/harness-worker\"\n", 2, 0},
 		{"演示适配器", "root.go", "package main\nvar _ = fixtureMaterializer{}\n", 0, 1},
 		{"登记码包", "fault.go",
-			"package worker\nimport \"dashu-harness-worker/internal/platform/specconst\"\n", 0, 0},
+			"package worker\nimport " +
+				"\"github.com/dashu-ai-lab/dashu-harness-worker/internal/platform/specconst\"\n", 0, 0},
 		{"干净源码", "fault.go", "package worker\nimport \"errors\"\n", 0, 0},
 	} {
 		t.Run(tc.name, func(t *testing.T) {

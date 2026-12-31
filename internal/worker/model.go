@@ -13,7 +13,7 @@ import (
 	"time"
 	"unicode/utf8"
 
-	"dashu-harness-worker/internal/platform/specconst"
+	"github.com/dashu-ai-lab/dashu-harness-worker/internal/platform/specconst"
 )
 
 const maxEpoch int64 = 9007199254740991

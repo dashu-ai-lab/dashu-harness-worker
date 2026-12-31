@@ -24,7 +24,7 @@ import (
 	"errors"
 	"slices"
 
-	"dashu-harness-worker/internal/platform/specconst"
+	"github.com/dashu-ai-lab/dashu-harness-worker/internal/platform/specconst"
 )
 
 // ErrAcceptedPending 表示 202 仅受理：继续按原键查证，不展示成功。

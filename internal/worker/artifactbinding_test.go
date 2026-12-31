@@ -7,7 +7,7 @@ import (
 	"strings"
 	"testing"
 
-	"dashu-harness-worker/internal/platform/specconst"
+	"github.com/dashu-ai-lab/dashu-harness-worker/internal/platform/specconst"
 )
 
 // 夹具字段只取评审稿已有坐标与摘要；测试不依赖网络或外部 SDK。

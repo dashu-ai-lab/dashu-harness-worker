@@ -12,7 +12,7 @@ import (
 	"errors"
 	"time"
 
-	"dashu-harness-worker/internal/platform/specconst"
+	"github.com/dashu-ai-lab/dashu-harness-worker/internal/platform/specconst"
 )
 
 // 门禁状态只登记权威契约给出的 OPEN；关闭、未决或未知都不构成放行。

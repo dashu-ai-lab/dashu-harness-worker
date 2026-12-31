@@ -40,7 +40,7 @@ import (
 	"sync"
 	"time"
 
-	"dashu-harness-worker/internal/platform/specconst"
+	"github.com/dashu-ai-lab/dashu-harness-worker/internal/platform/specconst"
 )
 
 // 状态取自 Worker API §3.1.2 的 execution_gate.state，不新增本地状态语义。

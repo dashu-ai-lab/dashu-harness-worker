@@ -13,7 +13,7 @@ import (
 	"path/filepath"
 	"slices"
 
-	"dashu-harness-worker/internal/platform/specconst"
+	"github.com/dashu-ai-lab/dashu-harness-worker/internal/platform/specconst"
 )
 
 // frozenSDKManifestNames 是三个 SDK package.json 的冻结包名登记，顺序固定。

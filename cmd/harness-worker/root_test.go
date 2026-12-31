@@ -13,7 +13,7 @@ import (
 	"strings"
 	"testing"
 
-	"dashu-harness-worker/internal/worker"
+	"github.com/dashu-ai-lab/dashu-harness-worker/internal/worker"
 )
 
 // completeEnv 在装配夹具之上补齐协调作用域、令牌文件与 journal 路径。

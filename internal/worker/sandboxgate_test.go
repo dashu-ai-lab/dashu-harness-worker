@@ -13,7 +13,7 @@ import (
 	"testing"
 	"time"
 
-	"dashu-harness-worker/internal/platform/specconst"
+	"github.com/dashu-ai-lab/dashu-harness-worker/internal/platform/specconst"
 )
 
 // 门禁夹具的固定时刻与三项权威期限；收紧后的有效截止早于许可截止。

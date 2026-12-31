@@ -8,8 +8,8 @@ package main
 import (
 	"context"
 
-	"dashu-harness-worker/internal/platform/specconst"
-	"dashu-harness-worker/internal/worker"
+	"github.com/dashu-ai-lab/dashu-harness-worker/internal/platform/specconst"
+	"github.com/dashu-ai-lab/dashu-harness-worker/internal/worker"
 )
 
 // governedMaterializer 承接锁定引用到一次性执行描述的解析。

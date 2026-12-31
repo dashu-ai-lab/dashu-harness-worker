@@ -12,7 +12,7 @@ import (
 	"sync"
 	"testing"
 
-	"dashu-harness-worker/internal/platform/specconst"
+	"github.com/dashu-ai-lab/dashu-harness-worker/internal/platform/specconst"
 )
 
 // 测试夹具只承接评审稿既有字段，不新增协议字段或业务监听。

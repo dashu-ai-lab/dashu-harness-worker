@@ -13,7 +13,7 @@ import (
 	"testing"
 	"time"
 
-	"dashu-harness-worker/internal/platform/specconst"
+	"github.com/dashu-ai-lab/dashu-harness-worker/internal/platform/specconst"
 )
 
 const fixtureOrigin = "https://worker-test.invalid"

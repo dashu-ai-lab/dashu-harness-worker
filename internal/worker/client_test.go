@@ -21,7 +21,7 @@ import (
 	"testing"
 	"time"
 
-	"dashu-harness-worker/internal/platform/specconst"
+	"github.com/dashu-ai-lab/dashu-harness-worker/internal/platform/specconst"
 )
 
 func clientCertificate(t *testing.T) (tls.Certificate, *x509.CertPool) {

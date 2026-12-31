@@ -13,8 +13,8 @@ import (
 	"strings"
 	"time"
 
-	"dashu-harness-worker/internal/platform/specconst"
-	"dashu-harness-worker/internal/worker"
+	"github.com/dashu-ai-lab/dashu-harness-worker/internal/platform/specconst"
+	"github.com/dashu-ai-lab/dashu-harness-worker/internal/worker"
 )
 
 // 部署装配只接受显式配置；未配置时默认二进制继续拒绝启动。

@@ -11,7 +11,7 @@ import (
 	"testing"
 	"time"
 
-	"dashu-harness-worker/internal/platform/specconst"
+	"github.com/dashu-ai-lab/dashu-harness-worker/internal/platform/specconst"
 )
 
 // gateAuthorityFunc 让测试把权威读端限定为可控的函数，不构造网络服务。
